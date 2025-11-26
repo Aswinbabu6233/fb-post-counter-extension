@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FB Marketplace Post Counter</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <h2>📊 FB Marketplace Counter</h2>
+    
+    <div>
+        <button id="scanBtn" title="Click to start scanning marketplace listings">Start Scan</button>
+    </div>
+
+    <div id="resultBox" style="display:none;">
+        <h3>📈 Summary</h3>
+        <p>Total Posts Found: <strong id="totalCount">0</strong></p>
+
+        <h3>📋 Detailed View</h3>
+        <button id="exportBtn" title="Download data as CSV file">Export CSV</button>
+        
+        <div style="overflow-x: auto; margin-top: 10px;">
+            <table id="dataTable" role="grid">
+                <thead>
+                    <tr>
+                        <th scope="col">Title</th>
+                        <th scope="col">Price</th>
+                        <th scope="col">Location</th>
+                        <th scope="col">Original Date</th>
+                        <th scope="col">Converted Date</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
